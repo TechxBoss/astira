@@ -1,106 +1,119 @@
 <div align="center">
 
-# Astira
+# ASTIRA
 
 ### A voice-first AI assistant for your desktop
 
-Talk naturally, ask questions, and work with an assistant designed to live on
-your computer.
+**Speak naturally. Get things done. Make the interface yours.**
 
-[**Download the latest release**](https://github.com/techxboss/astira/releases/latest)
-&nbsp; · &nbsp;
-[View all downloads](https://github.com/techxboss/astira/releases)
+[![Latest release](https://img.shields.io/github/v/release/techxboss/astira?display_name=tag&style=for-the-badge&color=00c9e8)](https://github.com/techxboss/astira/releases/latest)
+&nbsp;
+[![Platforms](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-Desktop-071923?style=for-the-badge)](https://github.com/techxboss/astira/releases)
 
-**Windows · macOS · Linux**
+<br>
+
+[**⬇ Download Astira**](https://github.com/techxboss/astira/releases/latest)
+&nbsp;&nbsp; · &nbsp;&nbsp;
+[Explore all releases](https://github.com/techxboss/astira/releases)
 
 </div>
 
-## See Astira
-
-Choose the HUD centre that suits you: the animated Arc Core, a 3D reactor, or
-the animated face. The screenshots below show the application in listening
-mode; live readings and activity vary by computer and session.
+<br>
 
 <p align="center">
-  <a href="astira-arc-core.png">
-    <img src="astira-arc-core.png" alt="Astira desktop HUD with the animated Arc Core centre" width="32%">
-  </a>
-  <a href="astira-reactor.png">
-    <img src="astira-reactor.png" alt="Astira desktop HUD with the 3D reactor centre" width="32%">
-  </a>
-  <a href="astira-face.png">
-    <img src="astira-face.png" alt="Astira desktop HUD with its animated face centre" width="32%">
-  </a>
+  <img src="astira-hero.png" alt="Astira desktop assistant showing the Arc Core HUD, system panels, voice status, and command area" width="100%">
 </p>
 
 <p align="center">
-  <sub>ARC CORE</sub>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <sub>REACTOR</sub>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <sub>ANIMATED FACE</sub>
+  <sub>THE ASTIRA DESKTOP HUD · ARC CORE · VOICE LISTENING VIEW</sub>
 </p>
 
-## What Astira can do
+## Your desktop, with an assistant built in
 
-- **Talk by voice** and get spoken responses.
-- **Work with your desktop** using supported computer-control tools.
-- **Research and create** with background tasks and saved routines.
-- **Personalize the HUD** with different centre styles and appearance settings.
-- **Extend capabilities** with compatible plugins.
+Astira is a voice-first desktop assistant with a customizable heads-up display.
+Talk with your configured AI provider, use supported desktop tools, and choose
+the visual style that feels right for you.
 
-Astira uses the AI provider you configure. Online AI features need an internet
-connection and may require your own provider account and API key. Plugins may
-have separate requirements and are not all included with the release.
-
-## Download and install
-
-Get the matching installer from the latest release:
-
-| Platform | Installer | Notes |
+| **Talk** | **Act** | **Personalize** |
 |---|---|---|
-| Windows x64 | [Download the Windows installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-Windows.bat) | Double-click the `.bat` file. No administrator access is normally needed. |
-| macOS Intel | [Download the macOS installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-macOS.command) | In Terminal, run `bash Install-Astira-macOS.command`. |
-| macOS Apple silicon | [Download the macOS installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-macOS.command) | The installer selects the package for your Mac. |
-| Linux x64 | [Download the Linux installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-Linux.sh) | In a terminal, run `bash Install-Astira-Linux.sh`. |
+| Voice conversation with spoken responses | Use supported computer-control and research tools | Switch between the Arc Core, 3D Reactor, and animated Face |
+| Configure the AI provider that works for you | Run longer work as background tasks and routines | Tune the HUD appearance to your preference |
 
-Installers download the matching application package and verify its SHA-256
-checksum. The application bundle includes Python and its packaged dependencies;
-you do not need to install Python separately.
+<p align="center">
+  <a href="astira-arc-core.png"><img src="astira-arc-core.png" alt="Astira with the Arc Core HUD centre" width="32%"></a>
+  <a href="astira-reactor.png"><img src="astira-reactor.png" alt="Astira with the 3D Reactor HUD centre" width="32%"></a>
+  <a href="astira-face.png"><img src="astira-face.png" alt="Astira with the animated Face HUD centre" width="32%"></a>
+</p>
 
-### Before installing
+<p align="center">
+  <strong>ARC CORE</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>3D REACTOR</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>ANIMATED FACE</strong>
+</p>
 
-- Release packages are large (roughly **0.8–1.3 GB** each); allow additional
-  free space while downloading and unpacking.
-- Astira may ask for microphone, camera, or accessibility permissions when you
-  use features that need them.
-- The macOS build is not signed or notarized. macOS Gatekeeper may require you
-  to approve it in **Privacy & Security**.
-- The Linux package is built on Ubuntu 22.04. Other distributions may require
-  additional system libraries.
-- The Windows installer is not code-signed, so Windows may show a reputation
-  warning.
+<p align="center">
+  <sub>Choose a centre and appearance in the app. Screenshots show a listening session; live readings vary by computer.</sub>
+</p>
 
-## Privacy and permissions
+## Get Astira
 
-Astira connects to the AI provider selected in its settings for online AI
-features. Review that provider's privacy terms and configure only the access
-you want to use. Keep API keys private; do not post them in issues or screenshots.
+Choose the installer for your computer from the
+[latest release](https://github.com/techxboss/astira/releases/latest).
+
+| Your computer | Download | How to start |
+|---|---|---|
+| **Windows 64-bit** | [Windows one-click installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-Windows.bat) | Double-click the downloaded `.bat` file. |
+| **Mac with Apple silicon** | [macOS installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-macOS.command) | Open Terminal in the download folder and run `bash Install-Astira-macOS.command`. |
+| **Mac with Intel** | [macOS installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-macOS.command) | Open Terminal in the download folder and run `bash Install-Astira-macOS.command`. |
+| **Linux 64-bit** | [Linux installer](https://github.com/techxboss/astira/releases/latest/download/Install-Astira-Linux.sh) | Open a terminal in the download folder and run `bash Install-Astira-Linux.sh`. |
+
+Installers fetch the matching application package and verify its SHA-256
+checksum. Python and the packaged application dependencies are included; you
+do not need to install Python separately.
+
+<details>
+<summary><strong>Before you install</strong></summary>
+
+- Packages are large (about **0.8–1.3 GB**); leave extra disk space for
+  downloading and unpacking.
+- Online AI features need an internet connection and a configured provider.
+  Your provider may require an account or API key.
+- Astira may ask for microphone, camera, or accessibility permissions when
+  you use features that need them.
+- The macOS build is not signed or notarized. Gatekeeper may require approval
+  in **System Settings → Privacy & Security**.
+- Windows may show a publisher/reputation warning because the installer is
+  not code-signed.
+- Linux is built on Ubuntu 22.04. Other distributions may need additional
+  system libraries.
+
+</details>
+
+## Privacy and safety
+
+Astira connects to the AI provider selected in its settings for online
+features. Review that provider's privacy terms and choose what access to
+configure. Keep API keys private; never include them in screenshots, issues,
+or public posts.
+
+Desktop-control features can interact with your computer. Review actions and
+grant operating-system permissions thoughtfully.
 
 ## Releases and source
 
-This repository is the public downloads page: application packages and
-installers are published under [Releases](https://github.com/techxboss/astira/releases).
-The application source code is not published here. The downloadable desktop
-application is a packaged binary; packaging is not encryption or a guarantee
-that binaries cannot be inspected or modified.
+This repository is the **public download page**. Installers and platform
+packages are published under [Releases](https://github.com/techxboss/astira/releases).
+The application source is not published in this repository. A packaged binary
+is not encryption and cannot be guaranteed to resist inspection or modification.
 
-License and third-party notices are included with the release. Please review
-them before redistributing or using the application.
+Review the license and third-party notices included with the release before
+redistributing or using the application.
 
-## Help
+## Need help?
 
-For installation problems, open a
-[GitHub issue](https://github.com/techxboss/astira/issues) and include your
-operating system and the installer step that failed. Never include API keys,
-tokens, or other private information.
+Check the [release notes](https://github.com/techxboss/astira/releases) first.
+For an installation issue, open a
+[GitHub issue](https://github.com/techxboss/astira/issues) with your operating
+system and the step that failed. **Do not post API keys, passwords, or tokens.**
